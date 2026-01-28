@@ -320,7 +320,7 @@ def main(fg_params_path, instr_params_path, output_dir):
 
 
 if __name__ == "__main__":    
-    fg_params_path    = f"../resources/medium_complexity.yaml"
+    fg_params_path    = f"../resources/d1s1_complexity.yaml"
     instr_params_path = f"../resources/instr_params_baselineEHF_pessimistic.yaml"
     output_dir        = f"../output/pysm_fg"
     
